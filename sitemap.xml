@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://blog.tonys-studio.top/tags/</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.tonys-studio.top/gallery/</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -12,15 +21,6 @@
   
   <url>
     <loc>https://blog.tonys-studio.top/link/</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.tonys-studio.top/tags/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -74,6 +74,15 @@
   </url>
   
   <url>
+    <loc>https://blog.tonys-studio.top/posts/Windows-File-Explorer-Performance-Issue-with-PDF/</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.tonys-studio.top/posts/Working-with-LLM-Agents/</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -93,15 +102,6 @@
   
   <url>
     <loc>https://blog.tonys-studio.top/categories/</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.tonys-studio.top/posts/Windows-File-Explorer-Performance-Issue-with-PDF/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -290,7 +290,7 @@
   </url>
   
   <url>
-    <loc>https://blog.tonys-studio.top/posts/Scam-From-Your-Own-Email-Address/</loc>
+    <loc>https://blog.tonys-studio.top/posts/Sanitize-your-C-C-Program-with-Sanitizers/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -299,7 +299,7 @@
   </url>
   
   <url>
-    <loc>https://blog.tonys-studio.top/posts/Sanitize-your-C-C-Program-with-Sanitizers/</loc>
+    <loc>https://blog.tonys-studio.top/posts/Scam-From-Your-Own-Email-Address/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -434,6 +434,15 @@
   </url>
   
   <url>
+    <loc>https://blog.tonys-studio.top/posts/Linux-Cheat-Sheet/</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.tonys-studio.top/posts/Linux-Commands/</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -444,15 +453,6 @@
   
   <url>
     <loc>https://blog.tonys-studio.top/posts/Linux-File-System/</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.tonys-studio.top/posts/Linux-Cheat-Sheet/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -758,15 +758,6 @@
   </url>
   
   <url>
-    <loc>https://blog.tonys-studio.top/posts/Database-Overview/</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.tonys-studio.top/posts/Curious-MSVC-Variadic-Macros/</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -786,6 +777,15 @@
   
   <url>
     <loc>https://blog.tonys-studio.top/posts/Database-Data-Model/</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.tonys-studio.top/posts/Database-Overview/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -1423,6 +1423,20 @@
   </url>
   
   <url>
+    <loc>https://blog.tonys-studio.top/tags/CUDA/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.tonys-studio.top/tags/CMake/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.tonys-studio.top/tags/Coq/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -1438,20 +1452,6 @@
   
   <url>
     <loc>https://blog.tonys-studio.top/tags/Git/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.tonys-studio.top/tags/CUDA/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.tonys-studio.top/tags/CMake/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1663,13 +1663,6 @@
   </url>
   
   <url>
-    <loc>https://blog.tonys-studio.top/categories/Course/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.tonys-studio.top/categories/Software-Engineering/Web-Development/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -1677,7 +1670,21 @@
   </url>
   
   <url>
+    <loc>https://blog.tonys-studio.top/categories/Course/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.tonys-studio.top/categories/Software-Engineering/DevOps/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.tonys-studio.top/categories/Course/Advanced-C-Workshop-CSCS/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1692,13 +1699,6 @@
   
   <url>
     <loc>https://blog.tonys-studio.top/categories/Blog/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.tonys-studio.top/categories/Course/Advanced-C-Workshop-CSCS/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1768,14 +1768,14 @@
   </url>
   
   <url>
-    <loc>https://blog.tonys-studio.top/categories/Tutorial/</loc>
+    <loc>https://blog.tonys-studio.top/categories/Tools-Utilities/Design-Multimedia/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://blog.tonys-studio.top/categories/Tools-Utilities/Design-Multimedia/</loc>
+    <loc>https://blog.tonys-studio.top/categories/Tutorial/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
